@@ -1,6 +1,6 @@
 ### **Join the SciBridgeAI Project**  
 
-This initiative, led by **Dr. Mashiur Rahman**, is designed to support the **biggani.org** community by helping **undergraduate students learn research methodologies and connect with the global scientific community**.  
+This initiative, led by **Dr. Mashiur Rahman**, is designed to support the **biggani.org** community by helping undergraduate students learn research methodologies, get guidance for higher education or research, and connect with the global scientific community.  
 
 If you're interested in contributing, please send an email to **Dr. Mashiur Rahman (Principal Investigator)** at **[biggani.org@gmail.com](mailto:biggani.org@gmail.com)** with the following details:  
 
