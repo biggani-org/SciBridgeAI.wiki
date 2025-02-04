@@ -1,10 +1,10 @@
 Welcome to the SciBridgeAI wiki!
 
-# **Proposal: Development of an AI-Powered Research Assistant for Bangladeshi Undergraduate Students**  
+# **Development of an AI-Powered Research Assistant for Bangladeshi Undergraduate Students**  
 
 ## **1. Introduction**  
 ### **1.1 Background & Motivation**  
-Bangladeshi undergraduate students, particularly those in private and public universities, often face significant challenges in understanding research methodologies, identifying research topics, and effectively communicating with potential supervisors for higher studies. While AI-based educational tools are emerging globally, there is no **dedicated AI agent fine-tuned to address the specific needs of Bangladeshi students** in research guidance, networking, and skill development.  
+Bangladeshi undergraduate students often face significant challenges in understanding research methodologies, identifying research topics, and effectively communicating with potential supervisors for higher studies. While AI-based educational tools are emerging globally, there is no **dedicated AI agent fine-tuned to address the specific needs of Bangladeshi students** in research guidance, networking, and skill development.  
 
 To bridge this gap, we propose developing an **AI-powered research assistant** based on a **customized open-source Large Language Model (LLM)**. This AI assistant will provide **real-time research guidance**, **personalized topic recommendations**, and **networking opportunities** with scientists and student communities. The AI will be bilingual (**Bangla & English**) and will operate as an **invitation-only, cloud-based system**, ensuring security and controlled user access.  
 
@@ -48,7 +48,7 @@ The model will be **fine-tuned** using the following **data sources**:
 ### **3.4 User Access & Security**  
 - **Invitation-only access** (controlled by an operations team).  
 - **Multi-Factor Authentication (MFA)** for security.  
-- Students verify accounts using **university email addresses**.  
+- Students verify accounts using **university email addresses**.  (optional)
 
 ## **4. Student Interaction & Features**  
 ### **4.1 Personalized Research Assistance**  
