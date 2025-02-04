@@ -15,7 +15,7 @@ If you’re interested in contributing, please send an email to **Dr. Mashiur Ra
 ✅ **How do you plan to contribute?**  
 
 📌 **Please Note:**  
-This is an **open-source, non-profit project**, and **no financial remuneration** will be provided. However, your contributions will be publicly available on **GitHub**, serving as a **valuable knowledge-sharing resource for students and researchers**.  
+This is an **open-source and non-profit project**. However, your contributions will be publicly available on **GitHub**, serving as a **valuable knowledge-sharing resource for students and researchers**.  
 
 Our goal is to **publish our findings in a scientific journal** and **deploy the AI-powered system on biggani.org**, offering **practical support to students and the research community**.  
 
