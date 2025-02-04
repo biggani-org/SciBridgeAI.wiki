@@ -2,7 +2,7 @@
 
 This initiative, led by **Dr. Mashiur Rahman**, aims to support the [Biggani.org](https://biggani.org/) community by helping **undergraduate students learn research methodologies, receive guidance for higher education and research, and connect with the global scientific community**.  
 
-If you’re interested in contributing, please send an email to **Dr. Mashiur Rahman (Principal Investigator)** at **[[biggani.org@gmail.com](mailto:biggani.org@gmail.com)](mailto:biggani.org@gmail.com)** with the following details:  
+If you’re interested in contributing, please send an email to **Dr. Mashiur Rahman (Principal Investigator)** at [biggani.org@gmail.com](mailto:biggani.org@gmail.com) with the following details:  
 
 ✅ **Full Name**  
 ✅ **Email Address** (Preferably your university email)  
