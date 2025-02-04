@@ -1,6 +1,6 @@
 Welcome to the SciBridgeAI wiki!
 
-# **Development of an AI-Powered Research Assistant for Bangladeshi Undergraduate Students**  
+# **SciBridgeAI: AI Assistant for research guidance, networking, and skill development**  
 
 ## **1. Introduction**  
 ### **1.1 Background & Motivation**  
